@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration - UET Peshawar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-badge">UET</span>
+        <span>Event Management</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="register.html" class="active">Register</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2 class="section-title">Event Registration Form</h2>
+
+    <div class="form-card">
+      <form action="#" method="get">
+        
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" class="form-control" placeholder="e.g. Mohammad Ali" required>
+          </div>
+          <div class="form-group">
+            <label for="regNo">Registration Number</label>
+            <input type="text" id="regNo" class="form-control" placeholder="e.g. 21CS01" required>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dept">Department</label>
+            <select id="dept" class="form-control" required>
+              <option value="">Select Department</option>
+              <option value="CS">Computer Science</option>
+              <option value="SE">Software Engineering</option>
+              <option value="EE">Electrical Engineering</option>
+              <option value="ME">Mechanical Engineering</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="semester">Semester</label>
+            <select id="semester" class="form-control" required>
+              <option value="">Select Semester</option>
+              <option value="1">1st Semester</option>
+              <option value="2">2nd Semester</option>
+              <option value="3">3rd Semester</option>
+              <option value="4">4th Semester</option>
+              <option value="5">5th Semester</option>
+              <option value="6">6th Semester</option>
+              <option value="7">7th Semester</option>
+              <option value="8">8th Semester</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="student@uetpeshawar.edu.pk" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" class="form-control" placeholder="0300-1234567" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Gender</label>
+          <div class="radio-group">
+            <label><input type="radio" name="gender" value="male" required> Male</label>
+            <label><input type="radio" name="gender" value="female"> Female</label>
+            <label><input type="radio" name="gender" value="other"> Other</label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="eventSelect">Select Event</label>
+            <select id="eventSelect" class="form-control" required>
+              <option value="">Choose Event</option>
+              <option value="hackathon">Annual Web Dev Hackathon</option>
+              <option value="cyber">Ethical Hacking Workshop</option>
+              <option value="robotics">Robo Wars Competition</option>
+              <option value="jobfair">Job & Internship Fair</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="tshirt">T-Shirt Size</label>
+            <select id="tshirt" class="form-control">
+              <option value="S">Small</option>
+              <option value="M" selected>Medium</option>
+              <option value="L">Large</option>
+              <option value="XL">Extra Large</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Food Preference</label>
+          <div class="radio-group">
+            <label><input type="radio" name="food" value="chicken" checked> Regular (Chicken)</label>
+            <label><input type="radio" name="food" value="veg"> Vegetarian</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="comments">Additional Comments / Remarks</label>
+          <textarea id="comments" class="form-control" rows="4" placeholder="Any specific requirements..."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-gradient">Submit Registration</button>
+          <button type="reset" class="btn btn-reset">Reset Form</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Department of Computer Science, UET Peshawar. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

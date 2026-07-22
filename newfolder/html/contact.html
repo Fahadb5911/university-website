@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - UET Peshawar</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <span class="logo-badge">UET</span>
+        <span>Event Management</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="schedule.html">Schedule</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2 class="section-title">Contact Information & Inquiries</h2>
+
+    <div class="contact-grid">
+      
+      <!-- Contact Info & Map -->
+      <div class="contact-info-card">
+        <h3>University Address</h3>
+        <p style="margin-top: 10px;">
+          <strong>Department of Computer Science</strong><br>
+          University of Engineering & Technology (UET)<br>
+          University Road, Peshawar, Khyber Pakhtunkhwa, Pakistan
+        </p>
+
+        <h3 style="margin-top: 20px;">Contact Details</h3>
+        <p><strong>Phone:</strong> +92 (91) 9216796</p>
+        <p><strong>Email:</strong> events@uetpeshawar.edu.pk</p>
+
+        <h3 style="margin-top: 20px;">Office Hours</h3>
+        <p>Monday – Friday: 08:00 AM – 04:00 PM</p>
+        <p>Saturday – Sunday: Closed</p>
+
+        <!-- Static Google Map Image -->
+        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=600&q=80" alt="Campus Location Map" class="map-placeholder">
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-info-card">
+        <h3>Send us a Message</h3>
+        <form action="#" method="get" style="margin-top: 15px;">
+          
+          <div class="form-group">
+            <label for="cName">Your Name</label>
+            <input type="text" id="cName" class="form-control" placeholder="Enter full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="cEmail">Your Email</label>
+            <input type="email" id="cEmail" class="form-control" placeholder="name@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="cSubject">Subject</label>
+            <input type="text" id="cSubject" class="form-control" placeholder="Inquiry subject" required>
+          </div>
+
+          <div class="form-group">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" class="form-control" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-gradient">Send Message</button>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Department of Computer Science, UET Peshawar. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
